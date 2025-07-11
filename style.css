@@ -1,0 +1,180 @@
+body {
+	background-color: #ffffffd4;
+	color: black;
+}
+
+body.dark-theme {
+	background-color: black;
+	color: #fff;
+}
+
+.logo {
+	height: 70px;
+	width: 70px;
+	float: left;
+}
+
+header {
+	background-color: #ebeaea;
+	height: 70px;
+	position: sticky;
+	top: 0px;
+}
+
+li {
+	list-style-type: none;
+}
+
+.ads {
+	text-decoration: none;
+	margin-left: 0;
+	padding-left: 0;
+}
+
+.ads1 {
+	text-decoration: none;
+	margin-left: 0;
+	padding-left: 0;
+}
+
+.about {
+	text-decoration: none;
+	margin-left: 0;
+	padding-left: 0;
+}
+
+.about2 {
+	text-decoration: none;
+	margin-left: 0;
+	padding-left: 0;
+}
+
+.home1 {
+	text-decoration: none;
+	margin-left: 0;
+	padding-left: 0;
+}
+
+.home2 {
+	text-decoration: none;
+	margin-left: 0;
+	padding-left: 0;
+}
+
+.navigation {
+	float: right;
+	margin-top: 15px;
+	margin-right: 44px;
+}
+
+.navigation li {
+	display: inline-block;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.navigation li a {
+	display: block;
+	position: relative;
+	padding: 10px 15px;
+}
+
+.navigation li a:hover {
+	background: #cdcdcd;
+}
+
+.background-image {
+	background-image: url('photos folder/main background.png');
+	width: 1464px;
+	height: 1100px;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+.telegram {
+	position: relative;
+}
+
+.discord {
+	position: relative;
+	left: 10px;
+}
+
+.telegram:hover {
+	transform: scale(1.25);
+}
+
+.discord:hover {
+	transform: scale(1.25);
+}
+
+.icons {
+	background-color: #d4d4d4;
+	background-size: 200px;
+}
+
+.switch {
+	position: relative;
+	display: block;
+	float: right;
+	width: 60px;
+	height: 34px;
+	left: -20px;
+	top: 33px;
+}
+
+.switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #ebeaea;
+	-webkit-transition: 0.4s;
+	transition: 0.4s;
+}
+
+.slider::before {
+	position: absolute;
+	content: '';
+	height: 26px;
+	width: 26px;
+	left: 4px;
+	bottom: 4px;
+	background-color: white;
+	-webkit-transition: 0.4s;
+	transition: 0.4s;
+}
+
+input:checked + .slider {
+	background-color: #d4d4d4;
+	box-shadow: 0 0 0 2px black, 0 0 8px black;
+}
+
+input:checked + .slider:before {
+	background-color: rgb(46, 45, 45);
+}
+
+input:focus + .slider {
+	box-shadow: 0 0 1px #ebeaea;
+}
+
+input:checked + .slider:before {
+	-webkit-transform: translateX(26px);
+	-ms-transform: translateX(26px);
+	transform: translateX(26px);
+}
+
+.slider.round {
+	border-radius: 34px;
+}
+
+.slider.round:before {
+	border-radius: 50%;
+}
